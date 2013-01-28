@@ -4,8 +4,8 @@ Welcome to the veye wiki!
 
 ## Commands
 
-1. [Me]() - access and manage your personal data
-2. 
+1. [Me]() - to access and manage your personal data
+2. [Products]() - to access & manage package related data 
 
 ## Recipes
 
