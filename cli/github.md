@@ -43,8 +43,14 @@ This command gives exception when you are trying to import already imported repo
 ```
 $> veye github import versioneye/veye
 $> veye github import versioneye/veye --branch=dev
+$> veye github import versioneye/veye --file=Gemfile.lock
 ```
 
+It's the most advanced subcommands under github namespace and accepts
+many commandline arguments, which may not be documented here.
+
+If you want to see all the acceptable arguments, please type `veye github`,
+which will show a help with all possible commandline arguments.
 
 ## Delete
 
