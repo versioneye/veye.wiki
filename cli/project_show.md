@@ -12,10 +12,13 @@ $> veye projects --format=table
 
 ## show information of specific project
 
-A `show` command expects a proper project_key, which you can from the list of already existing projects.
+A `info` required project-id, which you can find from the list of already existing projects.
 
 ```
-$> veye projects show rubygem_gemfile_1
-$> veye projects show rubygem_gemfile_1 --format=table
+#by default it shows only outdated dependencies
+$> bundle exec bin/veye projects info 56cf4d876b21e5003abcd620
+
+#show all the dependencies in the table
+$> bundle exec bin/veye projects --all=true info 56cf4d876b21e5003abcd620 --format=table 
 ```
 
