@@ -7,7 +7,7 @@ It fetches list of projects VersionEye is tracking for you.
 
 ```
 $> veye projects list
-$> veye projects --format=table
+$> veye projects list --format=table
 ```
 
 ## show information of specific project
